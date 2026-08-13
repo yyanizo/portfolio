@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>personal</title>
+    <link rel="stylesheet" href="persnal.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" 
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+      * {
+          font-family: poppins;
+          scroll-behavior: smooth;
+        }
+
+        body {
+          background-color: #eeeff1;
+        }
+
+        a {
+          text-decoration: none;
+        }
+
+        @media (max-width: 900px) {
+          .header {
+            padding: 0px 40px;
+          }
+
+          header .btns a {
+            font-size: 34px;
+          }
+          header .btns a span {
+            display: none;
+          }
+        }
+
+        @media (max-width: 900px) {
+          .hero .details .yy {
+            text-align: center;
+          }
+          .hero .details .pp {
+            font-size: 25px;
+          }
+          .hero .details .links a {
+            font-size: 25px;
+          }
+          .hero .details {
+            text-align: center;
+            margin: 0;
+            padding: 0;
+          }
+          .hero {
+            flex-direction: column-reverse;
+            padding: 0px 20px;
+            align-items: center;
+            margin: 0;
+          }
+          .hero .head .img {
+            width: 300px;
+          }
+          .details1 .title1 {
+            font-size: 50px;
+          }
+          .details1 .pp {
+            font-size: 25px;
+          }
+
+          .skill .cell {
+            font-size: 30px;
+          }
+          /*section3*/
+          .details11 {
+            text-align: center;
+          }
+          .details11 .title1 {
+            font-size: 50px;
+          }
+          .details2 {
+            flex-direction: column;
+            align-items: center;
+          }
+          .details2 .him h1 {
+            font-size: 30px;
+          }
+          .details2 .him p {
+            font-size: 22px;
+          }
+          .details2 .p {
+            font-size: 25px;
+          }
+          /*section4*/
+          .details22 {
+            flex-direction: column;
+          }
+          .details22 .ppp {
+            font-size: 25px;
+          }
+          .details22 .inputs {
+            font-size: 25px;
+          }
+          .socials a {
+            font-size: 45px;
+          }
+        }
+
+        header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 0px 70px;
+        }
+
+        .title {
+          font-weight: bold;
+          font-size: 1.4em;
+        }
+
+        .btns {
+          align-items: center;
+        }
+
+        .button {
+          border: none;
+          border-radius: 5px;
+          color: #1a1c20;
+          background-color: white;
+          font-size: 1.3em;
+          padding: 8px 15px;
+          margin-right: 10px;
+          cursor: pointer;
+          transition: 0.15s;
+        }
+
+      .button:hover {
+        background-color: rgb(216, 209, 209);
+      }
+
+      .button:active {
+        color: white;
+        background-color: black;
+      }
+
+      /*       section1         */
+
+      .hero {
+        display: flex;
+        justify-content: space-between;
+        margin: 40px 70px;
+      }
+
+      .details {
+        padding-right: 100px;
+      }
+
+      .yy {
+        font-size: 4em;
+      }
+
+      .pp {
+        font-size: 1.3em;
+      }
+
+      .img {
+        width: 350px;
+        border-radius: 50%;
+      }
+
+      .btn {
+        border: solid 2px;
+        border-radius: 8px;
+        padding: 8px 15px;
+        font-size: 1.3em;
+        margin-right: 15px;
+        display: inline-block;
+        margin-top: 10px;
+        transition: 0.5s;
+      }
+
+      .btn:hover{
+        color: #1a1c20;
+        transition: 0.5s;
+      }
+
+      .links {
+        margin-top: 40px;
+      }
+
+      /*       section2        */
+
+      .details1 {
+        margin: 150px 70px 30px;
+      }
+
+      .title1 {
+        font-size: 2.2em;
+      }
+
+      .skill {
+        display: flex;
+        justify-content: center;
+        font-size: 1.5em;
+        gap: 50px;
+        margin-bottom: 150px;
+      }
+
+      .cell i {
+        font-size: 1.4em;
+      }
+
+      /*       section3        */
+
+      #testimony {
+        margin-bottom: 150px;
+      }
+
+      .details11 {
+        margin: 40px 70px;
+      }
+
+      .details2 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 50px;
+        margin: 0px 70px;
+      }
+
+      .him img {
+        border-radius: 50%;
+      }
+
+      .him h1 {
+        text-align: center;
+      }
+
+      .him p {
+        text-align: center;
+        font-size: 1.1em;
+      }
+
+      .p {
+        font-size: 1.3em;
+      }
+
+      /*      section4       */
+
+      #contact {
+        margin-bottom: 100px;
+      }
+
+      .details22 {
+        display: flex;
+        justify-content: space-between;
+        gap: 50px;
+        margin: 0px 70px;
+      }
+
+      .ppp {
+        font-size: 1.3em;
+        flex: 5;
+      }
+
+      .inputs {
+        flex: 5;
+        font-size: 1.3em;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .in {
+        margin-bottom: 5px;
+      }
+
+      .inputs input, .inputs textarea {
+        border: solid 1px;
+        border-radius: 5px;
+        font-size: 1.1em;
+        padding: 5px 15px;
+        resize: none;
+      }
+
+      .inputs button {
+        margin-top: 5px;
+        font-size: 1.1em;
+        border: solid 1px;
+        border-radius: 5px;
+      }
+
+      .socials {
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        font-size: 1.9em;
+        margin-bottom: 150px;
+        margin-top: 150px;
+      }
+
+      .socials a {
+        color: inherit;
+      }
+
+      hr {
+        margin: 0px 25px;
+        border: #1a1c20 solid 1px;
+        opacity: 0.3;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="title">
+        <h1>Yanizo</h1>
+      </div>  
+      <div class="btns">
+        <a class="button" href="http://github.com">
+          <i class="fa-brands fa-github"></i>
+          <span>Github</span>
+        </a>
+        <a class="button" href="http://linkedin.com">
+          <i class="fa-brands fa-linkedin"></i>
+          <span>Linkedin</span>
+        </a>
+        <a class="button" href="mailto:zzyanis11@gmail.com">
+          <i class="fa-solid fa-envelope"></i>
+          <span>Email</span>
+        </a>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="details">
+        <h1 class="yy">Hi I'm Yanizo</h1>
+        <p class="pp">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eaque,
+          voluptatum esse. Tenetur animi nostrum harum voluptatem,
+          ex eligendi incidunt atque dicta laborum quo vero accusantium, 
+          enim dolores, earum et illum?
+        </p>
+        <div class="links">
+          <a class="btn" href="#skills">
+            <i class="fa-solid fa-code"></i>
+            <span>Skills</span>
+          </a>
+          <a class="btn" href="#testimony">
+            <i class="fa-solid fa-pen"></i>
+            <span>Testimony</span>
+          </a>
+          <a class="btn" href="#contact">
+            <i class="fa-solid fa-envelope"></i>
+            <span>contact</span>
+          </a>
+        </div>
+      </div>
+      <div class="head">
+        <img class="img" src="6408999c0e5a2c82958595e177334cea.jpg" alt="Me">
+      </div>
+    </section>
+    <section id="skills">   
+      <div class="details1">
+        <h1 align="center" class="title1">Skills</h1>
+        <p align="center" class="pp">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          Libero laborum earum sed similique officiis reiciendis cum voluptates.
+          Quam, accusantium cupiditate dolor cumque, obcaecati eveniet possimus
+          esse earum voluptate architecto veniam!
+        </p>
+      </div>
+      <div class="skill">
+        <div class="cell">
+          <i class="fa-brands fa-html5"></i>
+          <span>HTML</span>
+        </div>
+        <div class="cell">
+          <i class="fa-brands fa-css3-alt"></i>
+          <span>CSS</span>
+        </div>
+        <div class="cell">
+          <i class="fa-brands fa-js"></i>
+          <span>JavaScript</span>
+        </div>
+      </div>
+    </section>
+    <section id="testimony">
+      <div class="details11">
+        <h1 class="title1">Testimony</h1>
+      </div>
+      <div class="details2">
+        <div class="him">
+          <img src="6408999c0e5a2c82958595e177334cea.jpg" alt="him">
+          <h1>Mohamed Yanis</h1>
+          <p>Lorem ipsum dolor sit.</p>
+        </div>
+        <div class="p">
+          <p>
+            "Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+            Quaerat fugit ducimus natus dolor velit possimus,
+            dicta cumque nemo? Harum praesentium accusantium facilis 
+            reprehenderit est odio porro dolores quidem fuga! Modi 
+            omnis cumque itaque. Neque quidem error nisi corporis. 
+            Ipsa, illum."
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="details11">
+        <h1 class="title1">Contact</h1>
+      </div>
+      <div class="details22">
+        <div class="ppp">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+          Facere nulla laudantium amet fugit, officia, incidunt illo 
+          quod accusantium dicta distinctio iure adipisci corporis magnam 
+          similique minus repellendus aliquid accusamus reiciendis odio ipsa 
+          doloribus repellat? Minima, dolorum veritatis earum saepe eum
+          officiis magni repellat aliquam. Repellat quidem eaque pariatur 
+          nihil! Dolores?
+        </div>
+        <div class="inputs">
+          <p class="in">Name</p>
+          <input type="text" name="" id="">
+          <p class="in">Email</p>
+          <input type="text">
+          <p class="in">Message</p>
+          <textarea cols="30" rows="10"></textarea>
+          <button class="button" type="submit">Send message</button>
+        </div>
+      </div>
+    </section>
+    <hr>
+    <div class="socials">
+      <a href="https://www.instagram.com/yan.izo/">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="">
+        <i class="fa-brands fa-x-twitter"></i>
+      </a>
+      <a href="">
+        <i class="fa-brands fa-tiktok"></i>
+      </a>
+      <a href="">
+        <i class="fa-brands fa-youtube"></i>
+      </a>
+    </div>
+  </body>
+</html>
